@@ -23,6 +23,7 @@ export default function Privacy() {
               <li>The app shows ads through Google AdMob. Where the law requires it, you can choose whether ads may be personalized, and change your answer later.</li>
               <li>The app sends crash reports to Firebase Crashlytics. You can ask me to delete the ones your device sent.</li>
               <li>If you choose to report a bug or leave feedback from the app, what you write and a few app details are stored in Google Firebase so I can read it. A bug report can also carry your email address, if you give one, so I can reply. You can ask me to delete either.</li>
+              <li>The app sends usage statistics to Google Analytics for Firebase: which screens you open and which features you use, never what you type. In the EEA, the UK and Switzerland it does so only if you agree, and you can change your answer later.</li>
             </ul>
 
             <h2>Data stored on your device</h2>
@@ -75,9 +76,47 @@ export default function Privacy() {
             </p>
             <p>
               <strong>Deleting your crash data.</strong> At the bottom of Settings the app shows its contact email on the left and an App ID on the
-              right (tap either to copy it). The App ID is the Firebase installation ID attached to your crash reports. To have the crash data your
+              right (tap either to copy it). The App ID is the Firebase installation ID attached to your crash reports and your usage statistics. To have the crash data your
               device sent deleted, email me at tidishstudio@gmail.com with that App ID, and I will delete the data for that installation. Otherwise
               Crashlytics keeps reports for 90 days and then deletes them.
+            </p>
+
+            <h2>Usage statistics (Google Analytics for Firebase)</h2>
+            <p>
+              The app sends usage statistics to Google Analytics for Firebase, a Google service, so I can see which features are used and where new users
+              get stuck. I use them only to improve the app; I do not use them to personalize ads.
+            </p>
+            <p>
+              <strong>What is sent.</strong> The screens you open, and the things you do in the app: creating, copying or deleting a spellbook, adding,
+              removing or preparing spells, casting a spell and its slot level, taking a long rest, creating a tab, saving a note, opening the spell
+              download page, importing spells (started, cancelled, succeeded with how many were imported or skipped, or failed), turning a source on or
+              off, searching and whether the search found anything, starting a purchase, watching a rewarded ad, making or restoring a backup, and
+              sending a bug report or feedback. Three details about how you use the app go with them: which ruleset you use (2014 or 2024), whether you
+              removed ads, and how many sources you have. The app never sends what you type: not your search terms, spellbook names, notes, or the text
+              of a bug report or feedback.
+            </p>
+            <p>
+              Google Analytics also collects some things on its own: when the app is first opened, sessions and how long the app is in use, purchases
+              made through Google Play, ad impressions, your device model, Android version and app version, your language, an app instance ID, your
+              device&apos;s advertising ID, and a rough location (your country and region) worked out from your IP address. Google masks the IP address
+              and does not give it to me.
+            </p>
+            <p>
+              <strong>The App ID.</strong> The app attaches the App ID shown at the bottom of Settings (the same Firebase installation ID attached to
+              crash reports and bug reports) to your usage statistics, so one ID covers everything the app sends.
+            </p>
+            <p>
+              <strong>Your choice.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, the message the app shows on
+              launch (see Ads above) also asks whether usage statistics may be collected. Until you answer, and if you say no, the app sends no usage
+              statistics tied to the App ID. You change your answer in Settings, under Privacy, with &quot;Privacy options&quot;. Everywhere else usage
+              statistics are sent whenever the app can send them, as with crash reports, and there is no switch to turn them off. Statistics are not
+              sent from development builds of the app.
+            </p>
+            <p>
+              <strong>How long, and deleting it.</strong> Google Analytics keeps the details of what you did for 14 months and then deletes them;
+              totals (such as how many people used a feature on a day) are kept longer and cannot be linked to you. To have your usage statistics
+              deleted, email me at tidishstudio@gmail.com with the App ID from the bottom of Settings, and I will ask Google Analytics to delete
+              everything stored under it, along with your crash data and bug reports.
             </p>
 
             <h2>Bug reports and feedback you send (Cloud Firestore)</h2>
@@ -138,20 +177,23 @@ export default function Privacy() {
                 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data from apps that use its services</a>
               </li>
               <li>
-                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase, Crashlytics and Cloud Firestore</a>
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase, Crashlytics, Google Analytics for Firebase and Cloud Firestore</a>
+              </li>
+              <li>
+                <a href="https://support.google.com/analytics/answer/11582702" target="_blank" rel="noopener noreferrer">What Google Analytics for Firebase collects in apps</a>
               </li>
             </ul>
 
             <h2>Service providers</h2>
-            <p>I use the third parties named above to show ads, find crashes, store the bug reports and feedback you send and process purchases. They receive only what they need for that purpose, under their own policies.</p>
+            <p>I use the third parties named above to show ads, find crashes, count how the app is used, store the bug reports and feedback you send and process purchases. They receive only what they need for that purpose, under their own policies.</p>
 
             <h2>Your rights (GDPR)</h2>
             <p>
               If you are in the European Economic Area, the United Kingdom or Switzerland, the law gives you rights over personal data held about you.
-              I process data on three bases: your consent, for personalized ads, which you can withdraw at any time through Privacy options in Settings;
+              I process data on three bases: your consent, for personalized ads and for usage statistics, which you can withdraw at any time through Privacy options in Settings;
               my legitimate interest in keeping the app working, for crash reports; and your choice to send it, for bug reports and feedback, which
               you can take back by asking me to delete it. If you object to any of this, email me the App ID shown at the bottom of Settings and I
-              will delete that installation&apos;s crash data and bug reports. Feedback is not tied to the App ID; see above for deleting it.
+              will delete that installation&apos;s crash data, usage statistics and bug reports. Feedback is not tied to the App ID; see above for deleting it.
             </p>
             <p>You have the right to:</p>
             <ul>
@@ -164,7 +206,7 @@ export default function Privacy() {
             </ul>
             <p>
               To use any of these, email me at tidishstudio@gmail.com. The app has no accounts. The identifiers in my own records are the Firebase
-              installation ID attached to crash reports and bug reports, which I cannot link to a person on my own, and the email address in any bug
+              installation ID attached to crash reports, usage statistics and bug reports, which I cannot link to a person on my own, and the email address in any bug
               report where you entered one, together with what you wrote. Feedback carries neither. Tell me what
               you are asking and I will explain what I can and cannot find. Data that Google holds as its own controller, such as AdMob&apos;s ad data, is handled by
               Google, and you can use Google&apos;s own tools for it. Google may process data outside your country; see Google&apos;s policies above.
@@ -201,7 +243,7 @@ export default function Privacy() {
             <p>
               I may update this policy from time to time. Please review this page periodically. I will post any changes here.
             </p>
-            <p>This policy is effective as of 2026-10-28.</p>
+            <p>This policy is effective as of 2026-12-20.</p>
 
             <h2>Contact us</h2>
             <p>If you have any questions or suggestions about this policy, contact me at tidishstudio@gmail.com.</p>
