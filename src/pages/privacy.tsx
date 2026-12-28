@@ -116,7 +116,9 @@ export default function Privacy() {
               <strong>How long, and deleting it.</strong> Google Analytics keeps the details of what you did for 14 months and then deletes them;
               totals (such as how many people used a feature on a day) are kept longer and cannot be linked to you. To have your usage statistics
               deleted, email me at tidishstudio@gmail.com with the App ID from the bottom of Settings, and I will ask Google Analytics to delete
-              everything stored under it, along with your crash data and bug reports.
+              everything stored under it, along with your crash data and bug reports. I also keep a copy of these statistics in Google BigQuery,
+              another Google service, in my own project, to see the order things are done in. Each day's copy is deleted after 60 days, so after a
+              deletion request the last of it is gone within 60 days.
             </p>
 
             <h2>Bug reports and feedback you send (Cloud Firestore)</h2>
@@ -243,7 +245,7 @@ export default function Privacy() {
             <p>
               I may update this policy from time to time. Please review this page periodically. I will post any changes here.
             </p>
-            <p>This policy is effective as of 2026-12-20.</p>
+            <p>This policy is effective as of 2026-12-28.</p>
 
             <h2>Contact us</h2>
             <p>If you have any questions or suggestions about this policy, contact me at tidishstudio@gmail.com.</p>
